@@ -10,7 +10,7 @@
 | Arshit Jain | arshit | Arshit-Jain |
 | Sharum Mazharuddin | mazharud | sharum-m |
 
-## Meeting minutes
+## Meeting Minutes
 * [Meeting 1](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes#meeting-1)
 
 ## Project Part 1
