@@ -1,12 +1,14 @@
 # Welcome to Team icetea wiki
 
 ## Team Members
--
--
--
--
--
--
+| Name | CCID | GitHub |
+| --- | --- | --- |
+| Haris Noor | hnoor2 | harisnoor2 |
+| Jimmy Fan | chiaen | fannnen821 |
+| Prabal Mehra | prabal2 | Avg-user |
+| Avyaan Gulati | avyaan | Avyaan-7 |
+| Arshit Jain | arshit | Arshit-Jain |
+| Sharum Mazharuddin | mazharud | sharum-m |
 
 ## Meeting minutes
 * [Meeting 1](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes#meeting-1)
