@@ -1,5 +1,5 @@
 | User Story ID | Description | Story Points | Risk Level | Completed at Halfway? |
-| --- | --- | --- | --- | ---: |
+| --- | --- | --- | --- | :---: |
 | US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. | --- | High | ✅ |
 | US 02.01.04 | As an organizer, I want to set a registration period. | --- | Medium | ✅ |
 | US 02.02.01 | As an organizer I want to view the list of entrants who joined my event waiting list | --- | Low | ✅ |
