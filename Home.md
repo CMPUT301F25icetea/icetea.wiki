@@ -1,4 +1,4 @@
-# Team Members: 
+# Team Members
 -
 -
 -
@@ -6,11 +6,11 @@
 -
 -
 
-# Meeting minutes page:
+# Meeting minutes page
 
-# Project Part 1:
+# Project Part 1
 
-# Project Part 2:
+# Project Part 2
  - Product Backlog
  - User Interface Mockups and Storyboard Sequences
  - CRC Cards
