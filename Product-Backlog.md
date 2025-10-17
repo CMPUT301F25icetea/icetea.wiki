@@ -1,3 +1,5 @@
+Story Points rated using Fibonacci (1, 2, 3, 5, 8, ...)
+
 | User Story ID | Description | Story Points | Risk Level | Completed at Halfway? |
 | :---: | :---: | :---: | :---: | :---: |
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 2 | High | ✅ |
