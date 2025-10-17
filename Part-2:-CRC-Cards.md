@@ -1,1 +1,2 @@
-CRC Cards Here:
+| Reponsibilities| Collaborators |
+|----------------|---------------|
