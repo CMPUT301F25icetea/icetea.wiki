@@ -1,3 +1,4 @@
-#Lottery System
+# System
+## Lottery System
 | Reponsibilities| Collaborators |
 |----------------|---------------|
