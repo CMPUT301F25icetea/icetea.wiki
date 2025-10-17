@@ -1,3 +1,0 @@
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-
