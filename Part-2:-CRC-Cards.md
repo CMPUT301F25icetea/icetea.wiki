@@ -1,51 +1,69 @@
 # Event
-## addEntrant
+## EventActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-| Add the entrant to the lottery pool|
-## removeEntrant
+## EventEditActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-| Remove the entrant from the lottery pool|
-## startLottery
+## EventListActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-| Start the lottery system when the registration is due| finalizeAttendence|
-| Pass the result to finalizeAttendence| 
-## openRegistration
+## QRCodeReader
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-| When the registration begins, allow the entrant to register| 
-## closeRegistration
+## ImageUpload
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-| When the registration closes, stop entrants from entering the pool| startLottery
-| Trigger the lottery system|
-## finalizeAttendence
+## EventDB
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-| Store the finalized attendance when the lottery result is out| notifyEntrants
-| Trigger the notifyEntrants| 
-## notifyEntrants
+## EventDBConnector
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-| Notify the entrants when their name is picked and finalized|
+
+# LotterySystem
+## LotteryActivity
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+## LotteryEditActivity
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+## LotteryListActivity
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+# LotteryDB
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+# LotteryDBConnector
+| Reponsibilities| Collaborators |
+|----------------|---------------|
 
 # Entrant
+## EntrantActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-# Organizer
+## EntrantEditActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-# Lottery System
+## EntrantDB
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+## EntrantDBConnector
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+
 # Admin
+## AdminActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+# AdminDB
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+# AdmintDBConnector
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+
 # Notiflication
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-# Firebase
+## NotiflicationActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
