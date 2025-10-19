@@ -21,7 +21,8 @@
 | Reponsibilities| Collaborators |
 |----------------|---------------|
 | Manage the list of events| EventDB
-| Handle entrants leaving or joining| Event
+| Store the list of events into EventDB| Event
+| Handle entrants leaving or joining| 
 | Trigger lottery system|
 | Communicate with the database| 
 ## QRCodeReader
@@ -60,31 +61,44 @@
 | Generate the needed number of entrants from the pool| LotteryDB
 | Notify the picked entrants|
 | Update the attendance list| 
-# LotteryDB
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-# LotteryDBConnector
-| Reponsibilities| Collaborators |
-|----------------|---------------|
 
 # Entrant
-## EntrantActivity
+## EntrantAcitivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+| Display the entrant's name and detail | EntrantController
+| | EntrantEditActivity
 ## EntrantEditActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+| Edit or update the entrant name| EntrantController
+## EntrantController
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+| Store the entrants' data in EntrantDB | EntrantDB
+| update the entrant's information in the database |
 ## EntrantDB
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+| Upload entrant to Firebase | EntrantDBConnector
+| Read entrant from Firebase | Entrant
+| Remove entrant from Firebase| 
 ## EntrantDBConnector
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+| Connects to the Firebase Firestone database | EntrantDB
+## Entrant
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+| Keeps the entrant name |
+| Keeps the entrant sex |
+| Keeps the entrant age |
 
 # Admin
 ## AdminActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+## AdminController
 ## AdminDB
 | Reponsibilities| Collaborators |
 |----------------|---------------|
@@ -92,7 +106,14 @@
 | Reponsibilities| Collaborators |
 |----------------|---------------|
 
-# Notiflication
-## NotiflicationActivity
+# Organizer
+## OrganizerActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+## OrganizerDB
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+## OrganizerDBConnector
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+
