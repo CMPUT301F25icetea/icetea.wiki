@@ -18,7 +18,7 @@ Story Points rated using Fibonacci (1, 2, 3, 5, 8, ...)
 | US 01.05.03 | As an entrant, I want to decline the invitation when chosen to participate in an event. | 3 | Medium | ❌ |
 | US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event. | 2 | Low | ❌ |
 | US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. | 2 | High | ❌ |
-| US 01.06.01 | As an entrant, I want to view event details within the app by scanning the promotional QR code. | 3 | Medium | ✅ |
+| US 01.06.01 | As an entrant, I want to view event details within the app by scanning the promotional QR code. | 5 | Medium | ✅ |
 | US 01.06.02 | As an entrant, I want to sign up for an event directly from the event details. | 3 | Medium | ✅ |
 | US 01.07.01 | As an entrant, I want to be identified by my device so I don't have to use a username and password. | 5 | High | ❌ |
 | US 02.01.01 | As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app. | 5 | High | ✅ |
