@@ -98,7 +98,12 @@
 ## AdminActivity
 | Reponsibilities| Collaborators |
 |----------------|---------------|
+## AdminEditActivity
+| Reponsibilities| Collaborators |
+|----------------|---------------|
 ## AdminController
+| Reponsibilities| Collaborators |
+|----------------|---------------|
 ## AdminDB
 | Reponsibilities| Collaborators |
 |----------------|---------------|
@@ -108,6 +113,12 @@
 
 # Organizer
 ## OrganizerActivity
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+## OrganizerEditActivity
+| Reponsibilities| Collaborators |
+|----------------|---------------|
+## OrganizerController
 | Reponsibilities| Collaborators |
 |----------------|---------------|
 ## OrganizerDB
