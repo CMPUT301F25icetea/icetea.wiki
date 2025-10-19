@@ -31,15 +31,6 @@
 |----------------|---------------|
 | Notify the entrants when their name is picked and finalized|
 
-
-
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-| Keep details of information (even name, description, location, capacity, and more)| Lottry system
-| Keep QR code detail | Notification system
-| Allow entrants to join the event waitlist| Entrant
-| When the registration is due, pick the final participant from the pool|
-| Notify when the lottery is finalized|
 # Entrant
 | Reponsibilities| Collaborators |
 |----------------|---------------|
