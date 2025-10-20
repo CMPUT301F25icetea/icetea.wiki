@@ -9,19 +9,16 @@
 | Reponsibilities| Collaborators |
 |----------------|---------------|
 | Edit event details| EventController
-| Allow admin to upload poster| ImageUpload
+| Allow organizer to upload poster| ImageUpload
 | Display QR code | QRCodeReader
-| | Event
-## EventListActivity
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-| Display event list for entrants| EventController
 | | Event
 ## EventController
 | Reponsibilities| Collaborators |
 |----------------|---------------|
 | Manage the list of events| EventDB
 | Store the list of events into EventDB| Event
+| Add an event |
+| Remove an event |
 | Handle entrants leaving or joining| 
 | Trigger lottery system|
 | Communicate with the database| 
@@ -95,36 +92,18 @@
 | Keeps the entrant age |
 
 # Admin
-## AdminActivity
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-## AdminEditActivity
-| Reponsibilities| Collaborators |
-|----------------|---------------|
 ## AdminController
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-## AdminDB
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-## AdmintDBConnector
-| Reponsibilities| Collaborators |
-|----------------|---------------|
+| Manage platform | EntrantController
+| Edit users | EventController
+| Edit events |
 
 # Organizer
-## OrganizerActivity
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-## OrganizerEditActivity
-| Reponsibilities| Collaborators |
-|----------------|---------------|
 ## OrganizerController
 | Reponsibilities| Collaborators |
 |----------------|---------------|
-## OrganizerDB
-| Reponsibilities| Collaborators |
-|----------------|---------------|
-## OrganizerDBConnector
-| Reponsibilities| Collaborators |
-|----------------|---------------|
+| Manage event | EventController
+| Create event | EventController
+| Post QRCode | QRCodeReader
 
