@@ -104,6 +104,6 @@
 | Reponsibilities| Collaborators |
 |----------------|---------------|
 | Manage event | EventController
-| Create event | EventController
-| Post QRCode | QRCodeReader
+| Create event | QRCodeReader
+| Post QRCode |
 
