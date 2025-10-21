@@ -19,5 +19,5 @@
 ## Project Part 2
  - [Product Backlog](https://github.com/CMPUT301F25icetea/icetea/wiki/Product-Backlog)
  - User Interface Mockups and Storyboard Sequences
- - CRC Cards
+ - [CRC Cards](https://github.com/CMPUT301F25icetea/icetea/wiki/CRC-Cards)
  - [User Interface and Storyboard](https://github.com/CMPUT301F25icetea/icetea/wiki/User-Interface-and-Storyboard)
