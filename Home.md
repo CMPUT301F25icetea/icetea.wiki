@@ -11,7 +11,7 @@
 | Sharum Mazharuddin | mazharud | sharum-m |
 
 ## Meeting Minutes
-* [Meeting 1](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes#meeting-1)
+* [Meeting 1](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes:-Oct-16,-2025)
 
 ## Project Part 1
 * [teams.txt](https://github.com/CMPUT301F25icetea/icetea/blob/main/doc/team.txt)
