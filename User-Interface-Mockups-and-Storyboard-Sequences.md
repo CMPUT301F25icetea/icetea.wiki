@@ -7,9 +7,5 @@
 ### Admin:
 
 # Storyboard Sequences:
-### User:
 
-### Organizer:
-<img width="1030" height="1356" alt="Story" src="https://github.com/user-attachments/assets/ec738f88-d361-4b94-b08c-307bb03bf6b5" />
-
-### Admin:
+<img width="583" height="761" alt="Screenshot 2025-10-21 at 3 47 48 PM" src="https://github.com/user-attachments/assets/afe2a065-47df-4c2a-a583-2192bfe65b1e" />
