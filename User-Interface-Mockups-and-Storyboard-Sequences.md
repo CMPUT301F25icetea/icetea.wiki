@@ -26,3 +26,4 @@
 <img width="1700" height="2232" alt="storybooard2" src="https://github.com/user-attachments/assets/be6e0956-0c06-4710-939a-864144624713" />
 
 <img width="583" height="761" alt="Screenshot 2025-10-21 at 3 47 48 PM" src="https://github.com/user-attachments/assets/afe2a065-47df-4c2a-a583-2192bfe65b1e" />
+<img width="784" height="1600" alt="AdminStoryboard" src="https://github.com/user-attachments/assets/af2fe71e-fc43-4e1a-b37c-3d1e601bdcde" />
