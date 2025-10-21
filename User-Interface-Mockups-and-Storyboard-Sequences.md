@@ -1,6 +1,7 @@
 # User Interface Mockups:
-### 
-User:
+
+### User:
+
 ![mockup1](https://github.com/user-attachments/assets/a0f1388d-8205-4b3b-8fe9-53da833cdc47)
 
 
