@@ -5,7 +5,8 @@
 ![mockup1](https://github.com/user-attachments/assets/a0f1388d-8205-4b3b-8fe9-53da833cdc47)
 
 
-<img width="1700" height="2200" alt="mockup2" src="https://github.com/user-attachments/assets/e7b15287-4c08-4027-a7d9-97f0dbed660f" />
+<img width="1700" height="2200" alt="mockup2" src="https://github.com/user-attachments/assets/3cbccf27-6906-4cc5-95d5-1666ca4932d8" />
+
 
 
 
