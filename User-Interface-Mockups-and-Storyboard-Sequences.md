@@ -1,3 +1,5 @@
+
+
 # User Interface Mockups:
 
 ### User:
@@ -14,7 +16,8 @@
 ### Organizer:
 <img width="1057" height="1228" alt="Mock" src="https://github.com/user-attachments/assets/fbc5230e-dcee-493e-ab50-ccd87968d84f" />
 
-### 
+### Administrator
+<img width="810" height="1523" alt="ADMIN Mockup drawio" src="https://github.com/user-attachments/assets/dd8ca32e-3406-43f5-a8cf-5c38a3ea6b24" />
 
 
 # Storyboard Sequences:
