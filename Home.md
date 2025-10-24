@@ -12,7 +12,7 @@
 
 ## Meeting Minutes
 * [Meeting 1](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes:-Oct-16,-2025)
-* [Meeting 2]()
+* [Meeting 2](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes:-Oct-23,-2025)
 
 
 ## Project Part 1
