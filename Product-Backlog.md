@@ -7,7 +7,7 @@ Story Points rated using Fibonacci (1, 2, 3, 5, 8, ...)
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | 3 | High | ✅ |
 | US 01.01.04 | As an entrant, I want to filter events based on my interests and availability. | 3 | Medium | ❌ |
 | US 01.02.01 | As an entrant, I want to provide my personal information such as name, email, and optional phone number. | 1 | High | ✅ |
-| US 01.02.02 | As an entrant, I want to update information such as name, email, and contact information on my profile. | 2 | High | ✅ |
+| US 01.02.02 | As an entrant, I want to update information such as name, email, and contact information on my profile. | 2 | Medium | ❌ |
 | US 01.02.03 | As an entrant, I want to have a history of events I have registered for, whether I was selected or not. | 3 | Medium | ❌ |
 | US 01.02.04 | As an entrant, I want to delete my profile if I no longer wish to use the app. | 3 | Medium | ❌ |
 | US 01.04.01 | As an entrant, I want to receive notification when I am chosen to participate from the waiting list. | 3 | Medium | ❌ |
