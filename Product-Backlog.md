@@ -13,9 +13,9 @@ Story Points rated using Fibonacci (1, 2, 3, 5, 8, ...)
 | US 01.04.01 | As an entrant, I want to receive notification when I am chosen to participate from the waiting list. | 3 | Medium | ✅ |
 | US 01.04.02 | As an entrant, I want to receive notification when I am not chosen from the waiting list. | 3 | Medium | ❌ |
 | US 01.04.03 | As an entrant, I want to opt out of receiving notifications from organizers and admins. | 3 | Low | ❌ |
-| US 01.05.01 | As an entrant, I want another chance to be chosen from the waiting list if a selected user declines. | 5 | High | ❌ |
-| US 01.05.02 | As an entrant, I want to accept the invitation to register when chosen to participate in an event. | 3 | Medium | ❌ |
-| US 01.05.03 | As an entrant, I want to decline the invitation when chosen to participate in an event. | 3 | Medium | ❌ |
+| US 01.05.01 | As an entrant, I want another chance to be chosen from the waiting list if a selected user declines. | 5 | High | ✅ |
+| US 01.05.02 | As an entrant, I want to accept the invitation to register when chosen to participate in an event. | 3 | Medium | ✅ |
+| US 01.05.03 | As an entrant, I want to decline the invitation when chosen to participate in an event. | 3 | Medium | ✅ |
 | US 01.05.04 | As an entrant, I want to know how many total entrants are on the waiting list for an event. | 2 | Low | ❌ |
 | US 01.05.05 | As an entrant, I want to be informed about the criteria or guidelines for the lottery selection process. | 2 | High | ❌ |
 | US 01.06.01 | As an entrant, I want to view event details within the app by scanning the promotional QR code. | 5 | Medium | ✅ |
