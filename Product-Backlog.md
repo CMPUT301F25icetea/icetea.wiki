@@ -36,7 +36,7 @@ Story Points rated using Fibonacci (1, 2, 3, 5, 8, ...)
 | US 02.06.02 | As an organizer I want to see a list of all the cancelled entrants. | 1 | Medium | ✅ |
 | US 02.06.03 | As an organizer I want to see a final list of entrants who enrolled for the event. | 1 | High | ✅ |
 | US 02.06.04 | As an organizer I want to cancel entrants that did not sign up for the event | 1 | Medium | ✅ |
-| US 02.06.05 | As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. | 2 | Low | ✅ |
+| US 02.06.05 | As an organizer I want to export a final list of entrants who enrolled for the event in CSV format. | 2 | Low | ❌ |
 | US 02.07.01 | As an organizer I want to send notifications to all entrants on the waiting list | 2 | Low | ✅  |
 | US 02.07.02 | As an organizer I want to send notifications to all selected entrants | 2 | Medium | ✅  |
 | US 02.07.03 | As an organizer I want to send a notification to all cancelled entrants | 2 | Low | ✅  |
