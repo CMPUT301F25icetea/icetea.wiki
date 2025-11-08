@@ -15,7 +15,8 @@
 
 
 ### Organizer:
-<img width="1057" height="1228" alt="Mock" src="https://github.com/user-attachments/assets/fbc5230e-dcee-493e-ab50-ccd87968d84f" />
+<img width="1000" height="776" alt="Screenshot 2025-11-07 at 6 26 34 PM" src="https://github.com/user-attachments/assets/7f8b5d12-9290-4e76-baea-8ee2ded4e3b7" />
+
 
 ### Administrator
 <img width="810" height="1523" alt="ADMIN Mockup drawio" src="https://github.com/user-attachments/assets/dd8ca32e-3406-43f5-a8cf-5c38a3ea6b24" />
