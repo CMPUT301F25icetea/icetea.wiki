@@ -1,4 +1,3 @@
-# UML
 Generated with [PlantUML Parser](https://plantuml.com/)
 
 Edited with [InkScape](https://inkscape.org/)
