@@ -23,9 +23,17 @@
 
 
 # Storyboard Sequences:
+<img width="904" height="1366" alt="Screenshot 2025-11-07 at 6 32 01 PM" src="https://github.com/user-attachments/assets/691f5dc9-7eaa-4dd0-9282-395c6ddb6f8f" />
 
-<img width="1700" height="2232" alt="storyboard1" src="https://github.com/user-attachments/assets/c010139c-dc19-4f8d-91b6-6e3cdf54d7ed" />
-<img width="1700" height="2232" alt="storybooard2" src="https://github.com/user-attachments/assets/be6e0956-0c06-4710-939a-864144624713" />
 
-<img width="583" height="761" alt="Screenshot 2025-10-21 at 3 47 48 PM" src="https://github.com/user-attachments/assets/afe2a065-47df-4c2a-a583-2192bfe65b1e" />
-<img width="784" height="1600" alt="AdminStoryboard" src="https://github.com/user-attachments/assets/af2fe71e-fc43-4e1a-b37c-3d1e601bdcde" />
+
+<img width="1099" height="1436" alt="Screenshot 2025-11-07 at 6 32 38 PM" src="https://github.com/user-attachments/assets/81c528a5-6388-47a6-a300-e4c7e30f00d7" />
+
+
+<img width="1180" height="1437" alt="Screenshot 2025-11-07 at 6 32 53 PM" src="https://github.com/user-attachments/assets/e5621e7b-e531-4c1f-93b2-1effc9c61b01" />
+
+
+
+
+
+
