@@ -16,7 +16,7 @@
 * [Meeting 3](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes:-Oct-28,-2025)
 * [Meeting 4](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes:-Nov-6,-2025)
 * [Meeting 5](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes:-Nov-7,-2025)
-
+* [Meeting 6](https://github.com/CMPUT301F25icetea/icetea/wiki/Meeting-Minutes:-Nov-20,-2025)
 
 
 
