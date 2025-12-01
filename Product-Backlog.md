@@ -1,7 +1,7 @@
 Story Points rated using Fibonacci (1, 2, 3, 5, 8, ...)
 
-| User Story ID | Description | Story Points | Risk Level | Halfway Checkpoint? |
-| :---: | :---: | :---: | :---: | :---: |
+| User Story ID | Description | Story Points | Risk Level | Halfway Checkpoint? | Completed |
+| :---: | :---: | :---: | :---: | :---: | :---: |
 | US 01.01.01 | As an entrant, I want to join the waiting list for a specific event. | 1 | High | ✅ |
 | US 01.01.02 | As an entrant, I want to leave the waiting list for a specific event. | 1 | High | ✅ |
 | US 01.01.03 | As an entrant, I want to be able to see a list of events that I can join the waiting list for. | 3 | High | ✅ |
