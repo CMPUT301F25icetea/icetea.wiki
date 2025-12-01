@@ -19,7 +19,8 @@
 
 
 ### Administrator
-<img width="810" height="1523" alt="ADMIN Mockup drawio" src="https://github.com/user-attachments/assets/dd8ca32e-3406-43f5-a8cf-5c38a3ea6b24" />
+<img width="713" height="989" alt="admin2drawio" src="https://github.com/user-attachments/assets/a648d0fe-860d-47be-84b1-da71d5440f1f" />
+
 
 
 # Storyboard Sequences:
