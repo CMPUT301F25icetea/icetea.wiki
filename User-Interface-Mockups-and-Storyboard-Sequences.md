@@ -3,13 +3,8 @@
 # User Interface Mockups:
 
 ### User:
-
-<img width="775" height="1183" alt="Screenshot 2025-11-07 at 6 22 47 PM" src="https://github.com/user-attachments/assets/e6624daf-fbad-4442-8ddd-e9c7c0d3f899" />
-<img width="1003" height="871" alt="Screenshot 2025-11-07 at 6 22 56 PM" src="https://github.com/user-attachments/assets/8efe94e6-cf1e-40e7-aee9-a7f9691a789e" />
-
-
-<img width="1700" height="2200" alt="mockup2" src="https://github.com/user-attachments/assets/3cbccf27-6906-4cc5-95d5-1666ca4932d8" />
-
+<img width="1233" height="713" alt="Screenshot 2025-12-01 at 9 40 11 PM" src="https://github.com/user-attachments/assets/d2079376-f3a8-4f78-9cbd-7a48f35f7f5f" />
+<img width="1237" height="759" alt="Screenshot 2025-12-01 at 9 41 04 PM" src="https://github.com/user-attachments/assets/f80c0e4c-1439-4e9b-80f1-c3164fae8468" />
 
 
 
