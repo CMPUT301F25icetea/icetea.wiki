@@ -26,9 +26,7 @@
 # Storyboard Sequences:
 <img width="795" height="1200" alt="1st" src="https://github.com/user-attachments/assets/32cc5ead-b683-4f49-9df4-7b8e019feb53" />
 
-
-
-<img width="1099" height="1436" alt="Screenshot 2025-11-07 at 6 32 38 PM" src="https://github.com/user-attachments/assets/81c528a5-6388-47a6-a300-e4c7e30f00d7" />
+<img width="1100" height="1437" alt="2nd" src="https://github.com/user-attachments/assets/cfb471cc-a5c4-4b77-9440-3f0ec4a19846" />
 
 
 <img width="1180" height="1437" alt="Screenshot 2025-11-07 at 6 32 53 PM" src="https://github.com/user-attachments/assets/e5621e7b-e531-4c1f-93b2-1effc9c61b01" />
