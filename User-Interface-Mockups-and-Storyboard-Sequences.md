@@ -15,7 +15,7 @@
 
 
 ### Organizer:
-<img width="1000" height="776" alt="Screenshot 2025-11-07 at 6 26 34 PM" src="https://github.com/user-attachments/assets/7f8b5d12-9290-4e76-baea-8ee2ded4e3b7" />
+<img width="782" height="461" alt="org2 drawio" src="https://github.com/user-attachments/assets/23f17d68-0d62-448c-8530-8bfc6da16b48" />
 
 
 ### Administrator
