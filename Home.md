@@ -34,3 +34,7 @@
 ## Project Part 3
  - [Release](https://github.com/CMPUT301F25icetea/icetea/releases/tag/Project_Part_3)
  - [UML](https://github.com/CMPUT301F25icetea/icetea/wiki/UML)
+
+## Project Part 4
+ - [Release](https://github.com/CMPUT301F25icetea/icetea/releases/tag/Project_Part_4)
+ - [UML](https://github.com/CMPUT301F25icetea/icetea/wiki/UML)
